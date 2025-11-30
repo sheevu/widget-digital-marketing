@@ -1,0 +1,7 @@
+{
+  "name": "Sudarshan AI",
+  "description": "India's First Generative Intelligent AI Assistance for MSME Sales & Support.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
